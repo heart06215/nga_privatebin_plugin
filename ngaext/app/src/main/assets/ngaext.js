@@ -2179,7 +2179,7 @@
       panel.innerHTML =
         '<div class="ngaext-settings-box">' +
         '<button class="ngaext-settings-close" type="button">×</button>' +
-        '<h3>NGA 转译设置 <span style="font-size:12px;font-weight:400;color:#8B7857;">v0.2.0</span></h3>' +
+        '<h3>NGA 转译设置 <span style="font-size:12px;font-weight:400;color:#8B7857;">v0.3.0</span></h3>' +
         '<div class="ngaext-settings-highlight">' +
         '<div><b>直接显示全文</b><div class="ngaext-settings-sub">开启后卡片不再折叠，正文直接展示完整内容</div></div>' +
         '<button class="ngaext-set-btn ngaext-full-toggle" data-full type="button"></button></div>' +

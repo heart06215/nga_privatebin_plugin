@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         NGA 网页文本转译 (PrivateBin)
 // @namespace    https://github.com/heart06215/nga_privatebin_plugin
-// @version      0.2.0
+// @version      0.3.0
 // @description  把 NGA 帖子里的 PrivateBin（含 disroot 等节点）及常见外链在本地解密并直接显示在楼层下方（支持 v1/v2、Markdown、永久缓存）
 // @author       NGAExt
 // @match        *://bbs.nga.cn/read.php*
@@ -3021,7 +3021,7 @@
       panel.innerHTML =
         '<div class="ngaext-settings-box">' +
         '<button class="ngaext-settings-close" type="button">×</button>' +
-        '<h3>NGA 转译设置 <span style="font-size:12px;font-weight:400;color:#8B7857;">v0.2.0</span></h3>' +
+        '<h3>NGA 转译设置 <span style="font-size:12px;font-weight:400;color:#8B7857;">v0.3.0</span></h3>' +
         '<div class="ngaext-settings-highlight">' +
         '<div><b>直接显示全文</b><div class="ngaext-settings-sub">开启后卡片不再折叠，正文直接展示完整内容</div></div>' +
         '<button class="ngaext-set-btn ngaext-full-toggle" data-full type="button"></button></div>' +
